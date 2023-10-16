@@ -6,3 +6,5 @@ Ease OF use|
 Portability|
 Use Of|
 Cost|
+
+# Pugh Chart 
