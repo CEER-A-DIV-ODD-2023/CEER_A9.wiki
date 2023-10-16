@@ -9,4 +9,4 @@
 6|What Should be the feasibility of the machine|User friendly|Objective
 7|Will the cleaning process scratch the panels|No scratchless cleaning technology is used|Function|
 8|Can it be operated remotely as well|Yes it can be operated automaticaly and remotely as well|Function|
-9|Should it clean at a specific time each day|Yes it should clean after every 6hrs|objective|
+9|Should it clean at a specific time each day|Yes it should clean after every 6hrs|Objective|
