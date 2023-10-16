@@ -1,6 +1,6 @@
  # Team Number: `A9`
 ## Mentor Name: Prof.Abhinay Gupta
-## Need Statment:
+## Need Statment: Automatic Solar panel cleaning machine
 ## Team Details:
 
 | Sl No.|Name|Branch|Place|Photo|
