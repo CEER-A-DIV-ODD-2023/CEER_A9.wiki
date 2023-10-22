@@ -1,8 +1,8 @@
 # Prioritized Objectives
 |Objectives |Weightage|
 |---|---|
-safety|
-Ease OF use|
+Safety|
+Ease of use|
 Portability|
 Use Of|
 Cost|
