@@ -19,7 +19,7 @@ Score(+)|
 Score(-)|
 Total|
 
-# Justify for the sores given
+# Justify for the sources given
 |Design NO. |Objective| Score Allocated| Justify for the score| 
 |-|---------|----------------|----------------------|
 1| Power consumption|
