@@ -11,5 +11,39 @@
 8|Can it be operated remotely as well|Yes it can be operated automaticaly and remotely as well|Function|
 9|Should it clean at a specific time each day|Yes it should clean after every 6hrs|Objective|
 
+# Basic Survey And Requirements
+| Sl No.|Observation from survey|Requirements|
+|---|----|----| 
+|1|Solar panel cleaning| Automated machine|
+|2|Maximum budget| Less than 3000|
+|3|Size of machine|2ft-2ft|
+|4|Cleaning process|waterless|
+
+# Identifying clients objectives
+|Sl no.| Objectives|
+|---|---|
+|1|Waterless Cleaning|
+|2|User friendly|
+|3|Should clean after every 6 hrs
+|4|
+
+# Identfying Constraints
+|Sl no. | Constraints|
+|---|---|
+|1|The size of the machine should be 2ft-2ft
+|2|The cost the machine should be 3000
+|3|The weight of the machine should be maximum 5kg
+|4|
+|5|
+
+# Identifying Functions
+|Sl no.| Functions|
+|---|---|
+|1|Indication before and after the cleaning
+|2|Scratchless cleaning
+|3|Operated remotely 
+|4|
+|5|
+|6|
 
 
