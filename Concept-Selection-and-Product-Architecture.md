@@ -1,11 +1,11 @@
 # Prioritized Objectives
 |Objectives |Weightage|
 |---|---|
-Safety|
-Ease of use|
-Portability|
+Safety| 5
+Ease of use|8
+Portability|3
 Use Of|
-Cost|
+Cost|9
 
 # Pugh Chart 
 |Design Objectives |Weights |Design 1|Design 2|Design 3|
