@@ -37,7 +37,7 @@ Total|
  | |Portability|
  | |Maintainence|
  | |Cost|
-4 |Power consUmption|
+4 |Power consumption|
  | |Ease of Use|
  | |Portability|
  | |Maintanence|
