@@ -8,8 +8,8 @@ Use Of|
 Cost|
 
 # Pugh Chart 
-|Design Objectives |Weights |Design 1|Design 2|Design 3|Design 4|
-|------------------|--------|--------|--------|--------|--------|
+|Design Objectives |Weights |Design 1|Design 2|Design 3|
+|------------------|--------|--------|--------|--------|
 Safety|
 Ease of use|
 portability|
@@ -36,9 +36,4 @@ Total|
  | |Ease of Use|
  | |Portability|
  | |Maintainence|
- | |Cost|
-4 |Power consumption|
- | |Ease of Use|
- | |Portability|
- | |Maintanence|
  | |Cost|
