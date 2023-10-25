@@ -1,4 +1,5 @@
 # Function Tree
+![Screenshot 2023-10-25 131139](https://github.com/CEER-A-DIV-ODD-2023/CEER_A9/assets/146188417/5d9db648-d95a-48e7-8f23-9028f6a55dcc)
 
 
 
@@ -28,6 +29,7 @@
 
 # Concept Generation
 ### Concept 1:
+
 
 
 
