@@ -1,1 +1,0 @@
-![FUNCTION](https://github.com/CEER-A-DIV-ODD-2023/CEER_A9/assets/146186019/c7eacf76-07d6-41fa-9f61-d7057291f3fe)
