@@ -39,6 +39,7 @@
 
 
 ### Concept 2:
+![WhatsApp Image 2023-10-23 at 12 21 52 PM](https://github.com/CEER-A-DIV-ODD-2023/CEER_A9/assets/146188417/a4c96706-43e2-4935-a841-2079cd125ee4)
 
 
 
