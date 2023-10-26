@@ -34,7 +34,7 @@ Make a automatic solar panel cleaning machine,with dry cleaning, cleaning indica
 |4|
 
 ## Definition 1.2
-Design  Automatic solar panel cleaning machine with involves dry cleaning must be user friendly and should clean at cycle of 6hr every day.The price should be around ₹3000, size 2ft-2ft-2ft, Weight must be maximum 5kg.
+Design  Automatic solar panel cleaning machine with involves dry cleaning must be user friendly and should clean at cycle of 6hr every day.
 
 
 # Identfying Constraints
@@ -56,4 +56,7 @@ Design  Automatic solar panel cleaning machine with involves dry cleaning must b
 |5|
 |6|
 
+
+## Definition 1.3 
+Design a automatic solar panel cleaning machine,which indactes before and after the cleaning perfoms dry and scratchless cleaning,cleans at a cycle of 6hrs per day and The price should be around ₹3000, size 2ft-2ft-2ft, Weight must not 5kg.
 
