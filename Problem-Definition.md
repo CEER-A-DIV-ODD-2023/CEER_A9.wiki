@@ -28,12 +28,13 @@ Make a automatic solar panel cleaning machine,with dry cleaning, cleaning indica
 # Identifying clients objectives
 |Sl no.| Objectives|
 |---|---|
-|1|Waterless Cleaning|
+|1|Dry cleaning |
 |2|User friendly|
-|3|Should clean after every 6 hrs
+|3|Clean in a cycle of 6hr 
 |4|
 
 ## Definition 1.2
+Design  Automatic solar panel cleaning machine with involves dry cleaning must be user friendly and should clean at cycle of 6hr every day.The price should be around ₹3000, size 2ft-2ft-2ft, Weight must be maximum 5kg.
 
 
 # Identfying Constraints
@@ -51,7 +52,7 @@ Make a automatic solar panel cleaning machine,with dry cleaning, cleaning indica
 |1|Indication before and after the cleaning
 |2|Scratchless cleaning
 |3|Operated remotely 
-|4|
+|4|6hr cycle of cleaning per day
 |5|
 |6|
 
