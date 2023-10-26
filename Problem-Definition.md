@@ -1,15 +1,21 @@
+# Automatic Solar Panel Cleaning Machine
+
 # Questions And Answers
-|Sl No.|Questions|Answers|Objective/Function/Constrain| 
-|-----|----------|--------|--------------------------|
-1| What should be the size of the machine|2ft-2ft|Constrain|
-2|Whta should be the cost of the machine|3000|Constrain|
-3|Should the cleaning method involve the use of water, or be  waterless|Waterless|Objective|
-4|What should be the maximum weight of the machine|Minimum 5kg|Constrain|
-5|Should an indication be provided before and after the cleaning process|Yes|Function|
-6|What Should be the feasibility of the machine|User friendly|Objective
-7|Will the cleaning process scratch the panels|No scratchless cleaning technology is used|Function|
-8|Can it be operated remotely as well|Yes it can be operated automaticaly and remotely as well|Function|
-9|Should it clean at a specific time each day|Yes it should clean after every 6hrs|Objective|
+|Sl No.|Questions|Answers|Objective|Function|Constrain| 
+|-----|----------|-------|---------|---------|------|
+1| What should be the size of the machine|2ft-2ft-2ft|||☑|
+2|Whta should be the cost of the machine|₹3000|||☑
+3|What type of cleaning is required?|Dry cleaning|☑||
+4|What should be the maximum weight of the machine|Maximum 5kg|||☑
+5|Should an indication be provided before and after the cleaning process|Yes||☑|
+6|What Should be the feasibility of the machine|User friendly|☑
+7|**Will the cleaning process scratch the panels|No scratchless cleaning technology is used||☑**
+8|Can it be operated remotely as well|Yes it can be operated remotely as well||☑
+9|Do you need a specifi cycle of cleaning per day |Yes it should clean after every 6hrs a day |☑|
+
+
+## Definition 1.1
+Make a automatic solar panel cleaning machine,with dry cleaning, cleaning indication and clean at a particular cycle per day.The size should not exceed above 2cubic  feet and the range should be around ₹3000 within 60 days.
 
 # Basic Survey And Requirements
 | Sl No.|Observation from survey|Requirements|
@@ -27,10 +33,13 @@
 |3|Should clean after every 6 hrs
 |4|
 
+## Definition 1.2
+
+
 # Identfying Constraints
 |Sl no. | Constraints|
 |---|---|
-|1|The size of the machine should be 2ft-2ft
+|1|The size of the machine should be 2ft-2ft-2ft
 |2|The cost the machine should be 3000
 |3|The weight of the machine should be maximum 5kg
 |4|
