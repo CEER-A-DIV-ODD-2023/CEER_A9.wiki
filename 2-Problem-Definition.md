@@ -4,9 +4,9 @@
 |Sl No.|Questions|Answers|Objective|Function|Constrain| 
 |-----|----------|-------|---------|---------|------|
 1| What should be the size of the machine|2ft-2ft-2ft|||☑|
-2|Whta should be the cost of the machine|₹3000|||☑
+2|What should be the cost of the machine|₹3000|||☑
 3|What type of cleaning is required?|Dry cleaning|☑||
-4|What should be the maximum weight of the machine|Maximum 5kg|||☑
+4|What should be the maximum weight of the machine|Minimum 5kg|||☑
 5|Should an indication be provided before and after the cleaning process|Yes||☑|
 6|What Should be the feasibility of the machine|User friendly|☑
 7|**Will the cleaning process scratch the panels|No scratchless cleaning technology is used||☑**
