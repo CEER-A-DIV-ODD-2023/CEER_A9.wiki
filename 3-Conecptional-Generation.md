@@ -29,7 +29,7 @@
 
 
 # Concept Generation
-### Concept 1:
+### Concept 1:Name:Museb Shaikh       Div:A        Team:A9              
 <img src="https://github.com/CEER-A-DIV-ODD-2023/CEER_A9/assets/146185806/6e64b1d9-ac29-4570-bb7d-30fe37c9b05a" height="500" width="500">
 
 
@@ -43,7 +43,7 @@
 
 
 
-### Concept 2:
+### Concept 2:Name:Aishwary  Div:A     Team:A9
 <img src="https://github.com/CEER-A-DIV-ODD-2023/CEER_A9/assets/146188417/a4c96706-43e2-4935-a841-2079cd125ee4" height="500" width="400">
 
 
@@ -52,6 +52,6 @@
 
 
 
-###  Concept 3:
+###  Concept 3: Name:Mohammadjafar Ambari    Div:a    team:A9
 <img src="https://github.com/CEER-A-DIV-ODD-2023/CEER_A9/assets/146185806/219f42f3-4b53-42eb-bf65-486582d45197" height="500" width="500">
 
