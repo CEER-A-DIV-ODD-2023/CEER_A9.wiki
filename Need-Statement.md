@@ -1,1 +1,0 @@
-Automatic Solar Panel Cleaning Machine
