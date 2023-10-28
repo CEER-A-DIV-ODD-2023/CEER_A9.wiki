@@ -22,7 +22,7 @@
 |-|---------------------|-------|-------|-------|-------|
 |1|Movement|
 |2|Cleaning|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A9/assets/146188417/97bfc604-344a-46f6-9e33-053fdccbf95a)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A9/assets/146188417/b5f02dac-d619-4186-8409-4393cd8a4534)|![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A9/assets/146188417/f9edc52e-7c91-4694-b8b4-3c299cbaf4f3)
-|3|Indicators|
+|3|Indicators|![](https://user-images.githubusercontent.com/119481498/208050943-c9c394e0-9401-495b-8ea4-793d183f2a36.png)|
 |4|
 |5|
 |6|
