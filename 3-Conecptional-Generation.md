@@ -20,9 +20,9 @@
 # Morphological Chart
 |Serial NO.|Subfunctions|Means 1|Means 2|Means 3|Means 4|
 |-|---------------------|-------|-------|-------|-------|
-|1|
-|2|
-|3|
+|1|Movement|
+|2|Cleaning|
+|3|Indicators|
 |4|
 |5|
 |6|
