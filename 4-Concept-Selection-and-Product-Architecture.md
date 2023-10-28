@@ -22,18 +22,15 @@ Total|31|0|36|30|
 # Justify for the sources given
 |Design NO. |Objective| Score Allocated| Justify for the score| 
 |-|---------|----------------|----------------------|
-1| Power consumption|
- | | Ease of Use|
+1| Ease of Use|
  |  |Portability|
- | |Maintainence|
+ | |Use of standard parts|
  |  |Cost|
-2|Power consumption|
- | |Ease of Use|
+2 | Ease of Use|
  | |Portability|
- | |Maintainence|
+ | |Use of standard parts|
  | |Cost|
-3 |Power consumption|
- | |Ease of Use|
+3 | Ease of Use|
  | |Portability|
- | |Maintainence|
+ | |Use of standard parts|
  | |Cost|
