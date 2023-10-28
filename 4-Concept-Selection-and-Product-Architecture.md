@@ -1,23 +1,23 @@
 # Prioritized Objectives
 |Objectives |Weightage|
 |---|---|
-Safety| 5
+Safety|5
 Ease of use|8
 Portability|3
-Use Of|
-Cost|9
+Use Of standard parts|8
+Cost|7
 
 # Pugh Chart 
 |Design Objectives |Weights |Design 1|Design 2|Design 3|
 |------------------|--------|--------|--------|--------|
-Safety|
-Ease of use|
-portability|
-Use of standard parts|
-Cost|
+Safety|5|
+Ease of use|8|
+portability|3|
+Use of standard parts|8|
+Cost|7|
 Score(+)|
 Score(-)|
-Total|
+Total|31|
 
 # Justify for the sources given
 |Design NO. |Objective| Score Allocated| Justify for the score| 
