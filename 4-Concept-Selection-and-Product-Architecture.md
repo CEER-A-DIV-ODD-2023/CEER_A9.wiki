@@ -10,9 +10,9 @@ Cost|7
 # Pugh Chart 
 |Design Objectives |Weights |Design 1|Design 2|Design 3|
 |------------------|--------|--------|--------|--------|
-Safety|5|
-Ease of use|8|
-portability|3|
+Safety|5|Datum
+Ease of use|8|Datum
+portability|3|Datum
 Use of standard parts|8|
 Cost|7|
 Score(+)|
