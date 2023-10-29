@@ -16,21 +16,21 @@
 
 
 # Interaction Details
-|Subsystem1|Subsystem2|Subsystem3|
+|Movement|Cleaning|Indication|
 |----------|----------|----------|
 Spatial|
 Data|
 Material|
 
 
-|Subsystem2|Subsystem1|Subsystem3|
+|Cleaning|Movement|Indication|
 |----------|----------|----------|
 Spatial|
 Data|
 Material|
 
 
-|Subsystem3|Subsystem1|Subsystem2|
+|Indication|Movement|Cleaning|
 |----------|----------|----------|
 Spatial|
 Data|
