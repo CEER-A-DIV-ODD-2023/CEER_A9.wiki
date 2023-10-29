@@ -1,3 +1,22 @@
+# Identification Of Functions 
+ |Team-A9|Function from user Perspective|Function from Designer Perspective|
+|-----|------------------------------|----------------------------------|
+||Automatic Solar Panel Cleaning Machine|Scratchless cleaning
+||Indication before and after the cleaning|Machine can be operated remotely as well
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Function Tree
 ![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A9/assets/146188417/dcead9d3-456f-4691-a8de-4b495980cce0)
 
