@@ -22,15 +22,18 @@ Total|31|0|36|30|
 # Justify for the sources given
 |Design NO. |Objective| Score Allocated| Justify for the score| 
 |-|---------|----------------|----------------------|
-1| Ease of Use|
- |  |Portability|
- | |Use of standard parts|
- |  |Cost|
-2 | Ease of Use|
- | |Portability|
- | |Use of standard parts|
- | |Cost|
-3 | Ease of Use|
- | |Portability|
- | |Use of standard parts|
- | |Cost|
+1 |Safety|---|---|
+|| Ease of Use|----|---|
+ |  |Portability|---|---|
+ | |Use of standard parts|---|---|
+ |  |Cost|---|---|
+2|Safety|5|
+ ||Ease of Use|16|
+ | |Portability|-3|
+ | |Use of standard parts|8|
+ | |Cost|7|
+3|Safety|10|Safety is concerned while installation
+ | |Ease of Use|8|
+ | |Portability|-3|
+ | |Use of standard parts|8|
+ | |Cost|7|
