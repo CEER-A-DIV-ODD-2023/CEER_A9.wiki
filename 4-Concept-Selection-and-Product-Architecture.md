@@ -14,7 +14,7 @@ Safety|5|Datum|+|++
 Ease of use|8|Datum|++|+
 portability|3|Datum|0|-|
 Use of standard parts|8|Datum|+|+
-Cost|7|Datum|+|-|
+Cost|7|Datum|+|+|
 Score(+)|--|--|33|33|
 Score(-)|--|--|0|3|
 Total|31|0|33|30|
@@ -36,4 +36,4 @@ Total|31|0|33|30|
  | |Ease of Use|8|It uses the same means of input command |
  | |Portability|-3|It is a fixed machine which makes to and fro wiper movement|
  | |Use of standard parts|8|Model is made up of standard equipments|
- | |Cost|7|Items used are a bit expensive|
+ | |Cost|7|All items used are affordable||
