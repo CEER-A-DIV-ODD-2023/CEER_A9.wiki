@@ -12,7 +12,7 @@ Cost|7
 |------------------|--------|--------|--------|--------|
 Safety|5|Datum|+|++
 Ease of use|8|Datum|++|+
-portability|3|Datum|-|-|
+portability|3|Datum|0|-|
 Use of standard parts|8|Datum|+|+
 Cost|7|Datum|+|-|
 Score(+)|--|--|36|33|
