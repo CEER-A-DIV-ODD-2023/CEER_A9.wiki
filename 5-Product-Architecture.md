@@ -10,10 +10,10 @@
 # Subsystem List
 |SL.No.| Subsystem|
 |------|-|
-|1 ||
-|2 ||
-|3 ||
-|4 ||
+|1|Movement|
+|2 |Cleaning|
+|3 |Indication
+
 
 # Interaction Details
 |Subsystem1|Subsystem2|Subsystem3|Subsystem4|
@@ -43,14 +43,4 @@ Spatial|
 Data|
 Material|
 
-
-# Selection of means for each concepts
-|Subfunction|Concept1|Concept2|Consept3|
-|-----------|--------|--------|--------|
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
 
