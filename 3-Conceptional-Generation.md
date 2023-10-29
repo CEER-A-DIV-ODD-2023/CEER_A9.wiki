@@ -82,7 +82,4 @@
 |-----------|--------|--------|--------|
 |Cleaning | Brush Based | Cloth Based|Wiper Based |
 |Movement |Vertical |Vertical  |To and fro Movement  |
-|| | | |
-| | | | |
-| | | | |
-| | | | |
+
