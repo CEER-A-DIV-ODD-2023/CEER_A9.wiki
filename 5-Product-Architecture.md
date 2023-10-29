@@ -19,7 +19,7 @@
 |Movement|Cleaning|Indication|
 |----------|----------|----------|
 Spatial|
-Data|
+Data||YES|
 Material|
 
 
@@ -27,12 +27,12 @@ Material|
 |----------|----------|----------|
 Spatial|
 Data|
-Material|
+Material|YES|
 
 
 |Indication|Movement|Cleaning|
 |----------|----------|----------|
-Spatial|
+Spatial||YES|
 Data|
 Material|
 
