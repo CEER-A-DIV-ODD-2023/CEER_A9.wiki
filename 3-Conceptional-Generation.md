@@ -77,3 +77,8 @@
 ###  Concept 3: Name:Mohammadjafar Ambari    Div:a    team:A9
 <img src="https://github.com/CEER-A-DIV-ODD-2023/CEER_A9/assets/146185806/219f42f3-4b53-42eb-bf65-486582d45197" height="500" width="500">
 
+# Selection of means for each concepts
+
+
+
+
