@@ -1,6 +1,5 @@
 # Functional Clustering
-![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A9/assets/146188417/65b550b1-1927-4b47-9f7e-2f56dc0dd33f)
-
+![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A9/assets/146188417/21a119fb-c4a8-4874-b6f7-aae8c103a779)
 
 
 
