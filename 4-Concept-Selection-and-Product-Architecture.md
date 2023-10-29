@@ -27,12 +27,12 @@ Total|31|0|33|30|
  |  |Portability|---|---|
  | |Use of standard parts|---|---|
  |  |Cost|---|---|
-2|Safety|5|
+2|Safety|5|Safety is concerned only while installation as it is a outdoor|
  ||Ease of Use|16|It uses the same means of input command|
  | |Portability|0|it has wheels to make vertical movement over the panel|
- | |Use of standard parts|8|Model is made of standard eqipments|
+ | |Use of standard parts|8|Model is made of standard equipments|
  | |Cost|7|All the items used are affordable|
-3|Safety|10|Safety is concerned only while installation as it is a outdoor and fixed machine|
+3|Safety|5|Safety is concerned only while installation as it is a outdoor and fixed machine|
  | |Ease of Use|8|It uses the same means of input command |
  | |Portability|-3|It is a fixed machine which makes to and fro wiper movement|
  | |Use of standard parts|8|Model is made up of standard equipments|
