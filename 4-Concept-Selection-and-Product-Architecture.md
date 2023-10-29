@@ -15,9 +15,9 @@ Ease of use|8|Datum|++|+
 portability|3|Datum|0|-|
 Use of standard parts|8|Datum|+|+
 Cost|7|Datum|+|-|
-Score(+)|--|--|36|33|
+Score(+)|--|--|33|33|
 Score(-)|--|--|0|3|
-Total|31|0|36|30|
+Total|31|0|33|30|
 
 # Justify for the sources given
 |Design NO. |Objective| Score Allocated| Justify for the score| 
@@ -29,7 +29,7 @@ Total|31|0|36|30|
  |  |Cost|---|---|
 2|Safety|5|
  ||Ease of Use|16|It uses the same means of input command|
- | |Portability|3|it has wheels to make vertical movement over the panel|
+ | |Portability|0|it has wheels to make vertical movement over the panel|
  | |Use of standard parts|8|Model is made of standard eqipments|
  | |Cost|7|All the items used are affordable|
 3|Safety|10|Safety is concerned only while installation as it is a outdoor and fixed machine|
