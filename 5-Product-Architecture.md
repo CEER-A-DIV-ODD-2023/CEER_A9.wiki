@@ -16,8 +16,8 @@
 
 
 # Interaction Details
-|Subsystem1|Subsystem2|Subsystem3|Subsystem4|
-|----------|----------|----------|----------|
+|Subsystem1|Subsystem2|Subsystem3|
+|----------|----------|----------|
 Spatial|
 Data|
 Material|
