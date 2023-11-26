@@ -27,7 +27,7 @@ Total|31|0|33|30|
  |  |Portability|---|---|
  | |Use of standard parts|---|---|
  |  |Cost|---|---|
-2|Safety|5|Safety is concerned only while installation as it is a outdoor|
+2|Safety|5|Safety is concerned only while installation as it is a outdoor Machine|
  ||Ease of Use|16|It uses the same means of input command|
  | |Portability|0|it has wheels to make vertical movement over the panel|
  | |Use of standard parts|8|Model is made of standard equipments|
