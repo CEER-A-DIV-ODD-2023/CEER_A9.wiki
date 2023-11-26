@@ -53,8 +53,7 @@ Design  Automatic solar panel cleaning machine with involves dry cleaning must b
 |2|Scratchless cleaning
 |3|Operated remotely 
 |4|6hr cycle of cleaning per day
-|5|
-|6|
+|5|Detect Obstacles Before Moving
 
 
 ## Definition 1.3 
