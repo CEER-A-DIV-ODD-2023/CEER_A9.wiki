@@ -3,7 +3,7 @@
 |-----|------------------------------|----------------------------------|
 ||Automatic Solar Panel Cleaning Machine|Scratchless cleaning
 ||Indication before and after the cleaning|Machine can be operated remotely as well
-
+| | |Detect Obstacle before moving |
 
 
 
