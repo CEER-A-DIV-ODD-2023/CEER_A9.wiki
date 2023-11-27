@@ -9,7 +9,7 @@
 4|What should be the maximum weight of the machine|Minimum 5kg|||☑
 5|Should an indication be provided before and after the cleaning process|Yes||☑|
 6|What Should be the feasibility of the machine|User friendly|☑
-7|**Will the cleaning process scratch the panels|No scratchless cleaning technology is used||☑**
+7|Do you need any specific thing in cleaning|Yes It should not scratch any panel while cleaning||☑
 8|Can it be operated remotely as well|Yes it can be operated remotely as well||☑
 9|Do you need a specifi cycle of cleaning per day |Yes it should clean after every 6hrs a day |☑|
 
