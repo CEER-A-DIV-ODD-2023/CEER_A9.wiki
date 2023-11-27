@@ -11,7 +11,7 @@
 6|What Should be the feasibility of the machine|User friendly|☑
 7|Do you need any specific thing in cleaning|Yes It should not scratch any panel while cleaning||☑
 8|Can it be operated remotely as well|Yes it can be operated remotely as well||☑
-9|Do you need a specifi cycle of cleaning per day |Yes it should clean after every 6hrs a day |☑|
+9|Do you need a specific requirement for cleaning |Yes it should clean once in every one week |☑|
 
 
 ## Definition 1.1
