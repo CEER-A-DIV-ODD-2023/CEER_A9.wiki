@@ -69,9 +69,7 @@
 ### Concept 2:Name:Aishwary 
 ###           Div:A 
 ###           Team:A9 
-<img src="https://github.com/CEER-A-DIV-ODD-2023/CEER_A9/assets/146185806/34c651a7-d3c0-4b35-9940-2c909506803d" height="500" width="500">
-
-
+ 
 
 
 
