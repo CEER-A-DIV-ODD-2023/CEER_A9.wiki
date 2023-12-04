@@ -53,6 +53,8 @@
 ### Concept 1: Name:Museb Shaikh
 ###           Div: A 
 ###           Team: A9   
+###           Roll No: 135
+###           SRN No: 02FE23BME
 <img src="https://github.com/CEER-A-DIV-ODD-2023/CEER_A9/assets/146185806/6e64b1d9-ac29-4570-bb7d-30fe37c9b05a" height="500" width="500">
 
 
@@ -69,6 +71,8 @@
 ### Concept 2:Name:Aishwary Dodamani
 ###           Div: A 
 ###           Team: A9  
+###           Roll No: 112
+###           SRN No:02FE23BCV021
 <img src="https://github.com/CEER-A-DIV-ODD-2023/CEER_A9/assets/146185806/f040e6d4-ee11-4e6c-b72e-e12fbc086507" height="500" width="500">
 
  
@@ -80,7 +84,9 @@
 
 ###  Concept 3: Name: Mohammadjafar Ambari 
 ###           Div: A 
-###           Team: A9 
+###           Team: A9
+###           Roll No: 139
+###           SRN No: 02FE23BCH029
 <img src="https://github.com/CEER-A-DIV-ODD-2023/CEER_A9/assets/146185806/219f42f3-4b53-42eb-bf65-486582d45197" height="500" width="500">
 
 # Selection of means for each concepts
