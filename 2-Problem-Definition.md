@@ -15,7 +15,7 @@
 
 
 ## Definition 1.1
-Design  Automatic solar panel cleaning machine with involves dry cleaning must be user friendly and should clean one every week.
+Design  Automatic solar panel cleaning machine with involves dry cleaning must be user friendly and should clean once every week.
 
 # Basic Survey And Requirements
 | Sl No.|Observation from survey|Requirements|
