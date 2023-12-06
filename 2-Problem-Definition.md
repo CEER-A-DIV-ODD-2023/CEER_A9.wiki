@@ -31,7 +31,7 @@ Design  Automatic solar panel cleaning machine with involves dry cleaning must b
 |1|Dry cleaning |
 |2|User friendly|
 |3|Clean in a cycle of 6hr 
-|4|
+
 
 ## Definition 1.2
 Make a automatic solar panel cleaning machine with dry cleaning, cleaning indication and clean at a particular cycle per day.The size should not exceed above 2cubic  feet and the range should be around ₹3000 within 60 days.
@@ -43,8 +43,8 @@ Make a automatic solar panel cleaning machine with dry cleaning, cleaning indica
 |1|The size of the machine should be 2ft-2ft-2ft
 |2|The cost the machine should be 3000
 |3|The weight of the machine should be maximum 5kg
-|4|
-|5|
+
+
 
 # Identifying Functions
 |Sl no.| Functions|
